@@ -1,6 +1,9 @@
 # home-air-quality
 
-ESP32-based air quality sensor node that reads particulate matter and CO₂/temperature/humidity data and publishes it over MQTT. The data is intended to be ingested by Ignition to create a home air quality monitoring system.
+ESP32-based air quality sensor node that reads particulate matter and CO₂/temperature/humidity data and publishes it over MQTT. The data is intended to be ingested by Ignition to create a home air quality monitoring system. I then have Prometheus scrape tag data and use Grafana to display it nicely.
+
+<img width="1906" height="762" alt="image" src="https://github.com/user-attachments/assets/998007ff-dbfc-4b38-aa08-f2b9950a0dae" />
+
 
 ## Hardware
 
