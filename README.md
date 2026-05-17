@@ -1,6 +1,6 @@
 # home-air-quality
 
-ESP32-based air quality sensor node that reads particulate matter and CO₂/temperature/humidity data and publishes it over MQTT.
+ESP32-based air quality sensor node that reads particulate matter and CO₂/temperature/humidity data and publishes it over MQTT. The data is intended to be ingested by Ignition to create a home air quality monitoring system.
 
 ## Hardware
 
